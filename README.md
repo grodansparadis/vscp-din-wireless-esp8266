@@ -1,4 +1,7 @@
 # vscp-din-wireless-esp8266
+
+**Documentation:** <https://docs.vscp.org/>
+
 ESP8266 based VSCP controller in one module DIN package. The usage for the modul is to interface a P1 electricity meter and report meter readings over VSCP.
 
 Can be powered from the meter or externally.
